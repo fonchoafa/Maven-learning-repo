@@ -56,11 +56,11 @@
   <distributionManagement>
     <snapshotRepository>
       <id>nexusdeploymentrepo</id>
-      <url>http://44.201.26.248:8081/repository/hsbc-payment-gateway-snapshots-repo/</url>
+      <url>http://98.81.67.50:8081//repository/hsbc-payment-gateway-snapshots-repo/</url>
     </snapshotRepository>
     <repository>
       <id>nexusdeploymentrepo</id>
-      <url>http://44.201.26.248:8081/repository/hsbc-payment-gateway-releases-repo/</url>
+      <url>http://98.81.67.50:8081/repository/hsbc-payment-gateway-releases-repo/</url>
     </repository>
   </distributionManagement>
 
